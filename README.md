@@ -36,7 +36,7 @@ There are two stores.
 
 ## Delivery and timing
 
-- Printed books from the international store are delivered to **175 countries**; the address is entered at checkout and shipping is calculated there. Prices and time for 174 of them are in the open dataset **personalized-book-shipping-data** (data of 2026-12-16) and on https://skazka.ai/us/delivery.
+- Printed books from the international store are delivered to **175 countries**; the address is entered at checkout and shipping is calculated there. Prices and time for 174 of them are in the open dataset [personalized-book-shipping-data](https://github.com/skazkaai/personalized-book-shipping-data) (data of 2026-12-16) and on https://skazka.ai/us/delivery.
 - The table on the delivery page gives printing and delivery **together** in business days, from the moment the book is sent to print. Example (United States): standard mail from $5.69, 14–17 business days; express from $35.74, 8–11 business days.
 - Per the site, printing takes 7–10 business days in the holiday season (November 1 to January 10) and delivery 5–7 business days.
 - No tax is added at checkout; for destinations where the book is not printed in the same region a customs fee on arrival is possible and is paid by the recipient.

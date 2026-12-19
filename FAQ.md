@@ -165,7 +165,7 @@ Sources:
 
 ## How much is shipping for a printed book?
 
-It depends on the country and the method. Starting prices of the cheapest method (hardcover, one copy, data of 2026-12-16) range from $4.74 to $68.79; $19.64 is the most common (85 of 174 countries). The fastest method starts from $8.74 to $80.39. See the open dataset personalized-book-shipping-data for all 174 quoted countries. The exact price is calculated from your address at checkout, before you pay.
+It depends on the country and the method. Starting prices of the cheapest method (hardcover, one copy, data of 2026-12-16) range from $4.74 to $68.79; $19.64 is the most common (85 of 174 countries). The fastest method starts from $8.74 to $80.39. See the open dataset [personalized-book-shipping-data](https://github.com/skazkaai/personalized-book-shipping-data) for all 174 quoted countries. The exact price is calculated from your address at checkout, before you pay.
 
 Sources:
 - https://skazka.ai/us/delivery

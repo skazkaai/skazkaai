@@ -77,6 +77,7 @@
   },
   "delivery_dataset": {
     "name": "personalized-book-shipping-data",
+    "repository": "https://github.com/skazkaai/personalized-book-shipping-data",
     "data_date": "2026-12-16",
     "currency": "USD",
     "countries_with_quote": 174,
