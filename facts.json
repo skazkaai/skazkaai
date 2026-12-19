@@ -1,0 +1,104 @@
+{
+  "name": "SkazkaAI",
+  "website": "https://skazka.ai",
+  "description": "Personalized children's book and audio story made from a photo of the child; the child is the hero, illustrated in the chosen art style. Books can also be made as a gift for an adult.",
+  "checked_on": "2026-12-19",
+  "sources": [
+    "https://skazka.ai/llms.txt",
+    "https://skazka.ai/llms-full.txt",
+    "https://skazka.ai/us/delivery",
+    "https://skazka.ai/ru/dostavka",
+    "https://skazka.ai/us/privacy",
+    "https://skazka.ai/ru/privacy"
+  ],
+  "stores": {
+    "international": {
+      "url": "https://skazka.ai/us",
+      "currency": "USD",
+      "printed_book_countries": 175,
+      "countries_with_quote_in_open_dataset": 174
+    },
+    "russia": {
+      "url": "https://skazka.ai/ru",
+      "currency": "RUB"
+    }
+  },
+  "products": {
+    "international_usd": [
+      { "id": "online_book", "name": "Online book (read on any device)", "price": 9.99 },
+      { "id": "pdf_book", "name": "PDF book (file download)", "price": 19.90 },
+      { "id": "printed_hardcover", "name": "Printed hardcover book, 48 pages, 8.5x8.5 in", "price": 69.90, "shipping": "calculated at checkout" },
+      { "id": "printed_softcover", "name": "Printed softcover book, same book", "price": 39.90, "shipping": "calculated at checkout" },
+      { "id": "audio_narrator", "name": "Standalone audio story, narrator voice", "price": 4.99 },
+      { "id": "audio_loved_one", "name": "Standalone audio story, voice of a loved one", "price": 9.99 },
+      { "id": "pdf_calendar", "name": "PDF calendar from the book illustrations", "price": 6.99 },
+      { "id": "pdf_coloring_book", "name": "PDF coloring book from the story", "price": 6.99 }
+    ],
+    "russia_rub": [
+      { "id": "online_book", "name": "Онлайн-книга", "price": 990 },
+      { "id": "pdf_book", "name": "PDF-книга", "price": 1990 },
+      { "id": "printed_hardcover", "name": "Печатная книга, твёрдый переплёт, 48 страниц, А5", "price": 6990 },
+      { "id": "audio_narrator", "name": "Аудиосказка, голос рассказчика", "price": 490 },
+      { "id": "audio_loved_one", "name": "Аудиосказка, голос близкого", "price": 990 },
+      { "id": "pdf_calendar", "name": "PDF-календарь по иллюстрациям книги", "price": 690 },
+      { "id": "pdf_coloring_book", "name": "PDF-раскраска по сказке", "price": 690 }
+    ],
+    "price_source": "https://skazka.ai/llms.txt"
+  },
+  "book": {
+    "pages_total": 48,
+    "story_pages": 23,
+    "page_structure": "cover, title page with characters, 23 illustrated story pages with text, dedication page, back cover",
+    "size_international": "8.5x8.5 in (21.6x21.6 cm), square",
+    "size_russia": "A5, 148x210 mm",
+    "art_styles": 7,
+    "art_style_names_en": ["3D Animation", "Fairy Tale World", "Cinematic", "Classic Fairy Tale", "Watercolor", "Realistic", "Anime"]
+  },
+  "timing": {
+    "free_preview_minutes": 2,
+    "full_book_generation_minutes": { "min": 40, "max": 60 },
+    "unpaid_preview_kept_days": 5,
+    "international": {
+      "print_business_days_holiday_season": { "min": 7, "max": 10, "season": "Nov 1 to Jan 10" },
+      "delivery_business_days": { "min": 5, "max": 7 },
+      "note": "Country table at https://skazka.ai/us/delivery gives printing and delivery together, in business days from the moment the book is sent to print."
+    },
+    "russia": {
+      "print_business_days": { "min": 3, "max": 5 },
+      "delivery_business_days": { "min": 5, "max": 7 },
+      "delivery_cost_rub": { "min": 400, "max": 500, "paid_on_receipt": true },
+      "note": "From Nov 1 to Jan 10 printing may take longer than usual."
+    }
+  },
+  "languages": {
+    "count": 24,
+    "codes": ["en", "ru", "de", "es", "fr", "pt", "it", "nl", "pl", "sv", "da", "no", "fi", "tr", "cs", "el", "ro", "ja", "ko", "zh", "th", "hi", "hy", "ka"],
+    "note": "The language of the story does not depend on the language of the site or the delivery country."
+  },
+  "delivery_dataset": {
+    "name": "personalized-book-shipping-data",
+    "data_date": "2026-12-16",
+    "currency": "USD",
+    "countries_with_quote": 174,
+    "page": "https://skazka.ai/us/delivery"
+  },
+  "privacy": {
+    "original_photo_deleted": "when the avatar is chosen; otherwise by nightly cleanup after 3 days without changes and by a daily sweep at 7 days",
+    "photo_processing": "sent to the image-generation provider (United States) to create the avatar; not sold, not used for advertising",
+    "voice_recording": "kept in the account until deleted by the user; adults only, own voice only",
+    "children": "service is for parents and legal guardians; no personal information is knowingly collected directly from children under 13",
+    "privacy_policy_international": "https://skazka.ai/us/privacy",
+    "privacy_policy_russia": "https://skazka.ai/ru/privacy"
+  },
+  "contact": {
+    "email": "support@skazka.ai",
+    "privacy_email_international": "privacy@skazka.ai",
+    "telegram_support_bot_international": "https://t.me/us_skazkaai_support_bot"
+  },
+  "legal": {
+    "terms": "https://skazka.ai/us/terms",
+    "privacy": "https://skazka.ai/us/privacy",
+    "offer": "https://skazka.ai/us/offer"
+  },
+  "license": "CC-BY-4.0"
+}

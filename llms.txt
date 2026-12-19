@@ -1,0 +1,100 @@
+# SkazkaAI
+
+> SkazkaAI makes a personalized children's book and audio story from a photo of your child: the child becomes the hero of a unique story with illustrations in the art style you choose. Books can also be made as a gift for an adult. The site is available in 24 languages; printed books are delivered to 175 countries. The international store sells in USD; a separate Russian store sells in RUB.
+
+## Products and prices (international store, prices in USD)
+
+- Online book (read on any device): $9.99 USD
+- PDF book (file download): $19.90 USD
+- Printed hardcover book (48 pages, 8.5×8.5 inches): $69.90 USD; shipping is calculated at checkout
+- Printed softcover book (same book, softcover): $39.90 USD; shipping is calculated at checkout
+- Standalone audio story: $4.99 USD with a narrator voice, $9.99 USD with the voice of a loved one
+- PDF calendar from the book illustrations: $6.99 USD
+- PDF coloring book from the story: $6.99 USD
+
+## How it works
+
+1. Tell us about your child and upload a photo; choose an art style.
+2. Look at a free preview of the book before paying.
+3. After payment the full book is generated in about 40–60 minutes; you can edit the text and illustrations.
+4. Choose the format: online book, PDF, or a printed book (48 pages) delivered to your address.
+
+## Home page in every language
+
+- [English](https://skazka.ai/us): home page
+- [Russian (Русский)](https://skazka.ai/ru): home page
+- [German (Deutsch)](https://skazka.ai/de): home page
+- [Spanish (Español)](https://skazka.ai/es): home page
+- [French (Français)](https://skazka.ai/fr): home page
+- [Portuguese (Português)](https://skazka.ai/pt): home page
+- [Italian (Italiano)](https://skazka.ai/it): home page
+- [Dutch (Nederlands)](https://skazka.ai/nl): home page
+- [Polish (Polski)](https://skazka.ai/pl): home page
+- [Swedish (Svenska)](https://skazka.ai/sv): home page
+- [Danish (Dansk)](https://skazka.ai/da): home page
+- [Norwegian (Norsk)](https://skazka.ai/no): home page
+- [Finnish (Suomi)](https://skazka.ai/fi): home page
+- [Turkish (Türkçe)](https://skazka.ai/tr): home page
+- [Czech (Čeština)](https://skazka.ai/cs): home page
+- [Greek (Ελληνικά)](https://skazka.ai/el): home page
+- [Romanian (Română)](https://skazka.ai/ro): home page
+- [Japanese (日本語)](https://skazka.ai/ja): home page
+- [Korean (한국어)](https://skazka.ai/ko): home page
+- [Chinese (中文)](https://skazka.ai/zh): home page
+- [Thai (ไทย)](https://skazka.ai/th): home page
+- [Hindi (हिन्दी)](https://skazka.ai/hi): home page
+- [Armenian (Հայերեն)](https://skazka.ai/hy): home page
+- [Georgian (ქართული)](https://skazka.ai/ka): home page
+
+## Main pages (English)
+
+- [Personalized storybook about your child](https://skazka.ai/us/personalized-storybook)
+- [Storybook as a gift](https://skazka.ai/us/storybook-gift)
+- [Story generator](https://skazka.ai/us/story-generator)
+- [All books](https://skazka.ai/us/personalized-books)
+- [Audio stories](https://skazka.ai/us/audio-stories)
+- [Holiday books](https://skazka.ai/us/personalized-christmas-books)
+- [About us](https://skazka.ai/us/about)
+- [Delivery of printed books](https://skazka.ai/us/delivery)
+- [Customer reviews](https://skazka.ai/us/reviews)
+- [Blog](https://skazka.ai/us/blog)
+
+## Frequently asked questions
+
+- [Questions and answers](https://skazka.ai/llms-full.txt): full answers about photos, styles, formats, pricing and delivery
+
+## Delivery
+
+- Printed books are delivered to 175 countries; the delivery address is entered at checkout and shipping is calculated there.
+- Printing takes 7–10 business days (holiday season, Nov 1 to Jan 10); delivery takes 5–7 business days.
+- Online books and PDF are available in your account as soon as the book is ready.
+
+## Contact and support
+
+- Email: support@skazka.ai
+- Telegram support bot: https://t.me/us_skazkaai_support_bot
+
+## Legal
+
+- [Terms of use](https://skazka.ai/us/terms)
+- [Privacy policy](https://skazka.ai/us/privacy)
+- [Service agreement (offer)](https://skazka.ai/us/offer)
+
+## Для российского магазина (на русском)
+
+Российский магазин — https://skazka.ai/ru, цены в рублях (RUB). Здесь можно заказать персональную книгу-сказку и аудиосказку с иллюстрациями по фото ребёнка.
+
+- Онлайн-книга (читать на любом устройстве): 990 ₽
+- PDF-книга (файл): 1 990 ₽
+- Печатная книга в твёрдом переплёте (48 страниц, A5): 6 990 ₽
+- Аудиосказка: 490 ₽ голосом рассказчика, 990 ₽ голосом близкого
+- PDF-календарь по иллюстрациям книги: 690 ₽
+- PDF-раскраска по сказке: 690 ₽
+
+Печать — 3–5 рабочих дней, доставка — 5–7 рабочих дней. Доставка оплачивается при получении и не входит в цену книги (400–500 ₽).
+
+- [Главная](https://skazka.ai/ru): российский магазин
+- [Сказка про ребёнка](https://skazka.ai/ru/skazka-pro-rebenka): персональная книга
+- [Аудиосказки](https://skazka.ai/ru/audio-skazki): озвучка сказки
+- [Отзывы](https://skazka.ai/ru/reviews)
+- [Оферта](https://skazka.ai/ru/offer), [политика конфиденциальности](https://skazka.ai/ru/privacy)
